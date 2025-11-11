@@ -1,5 +1,6 @@
-librosa==0.11.0
-music21==9.9.1
-numpy==2.0.2
-soundfile==0.13.1
-matplotlib==3.9.3
+numpy
+scipy
+numba
+librosa
+soundfile
+music21

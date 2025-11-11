@@ -1,0 +1,15 @@
+# venv и кеши
+venv/
+.env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE
+.vscode/
+.idea/
+
+# данные/экспорты
+data/*.wav
+*.musicxml
